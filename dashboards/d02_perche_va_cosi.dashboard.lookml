@@ -168,7 +168,7 @@
     col: 14
     width: 10
     height: 10
-  - name: "Negozi sotto le attese"
+  - name: "Elenco negozi sotto le attese"
     title: "Negozi sotto le attese"
     model: "voltaria_demo"
     explore: "negozi"

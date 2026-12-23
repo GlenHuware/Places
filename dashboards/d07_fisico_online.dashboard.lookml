@@ -89,7 +89,7 @@
     col: 18
     width: 6
     height: 3
-  - name: "Ordini al giorno ogni 1.000 luoghi, per distanza dal negozio"
+  - name: "Ordini al giorno per distanza dal negozio"
     title: "Ordini al giorno ogni 1.000 luoghi, per distanza dal negozio"
     model: "voltaria_demo"
     explore: "ordini_online"

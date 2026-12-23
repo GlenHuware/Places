@@ -135,6 +135,7 @@ explore: gemelli {
     sql_on: ${gemelli.id_negozio} = ${negozi.id_negozio} ;;
   }
   join: gemello {
+    view_label: "Negozio gemello"
     from: negozi
     type: left_outer
     relationship: many_to_one
